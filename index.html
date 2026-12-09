@@ -70,7 +70,7 @@
             </div>
         </section>
 
-        <section id="services" class="grid grid-cols-1 mt-10">
+        <section id="services" class="grid grid-cols-1 m-10">
             <div class="grid gap-2 text-center">
                 <h2 class="font-bold text-2xl text-center">Acompañamos a equipos en toda Latinoamérica</h2>
                 <p class="text-center ">
@@ -80,24 +80,24 @@
             </div>
 
             <ul class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 my-10">
-                <li class="service-item">
-                    <img class="service-icon" src="assets/icons/publishing.svg" alt="">
-                    <div>
-                        <h3>Publicación</h3>
+                <li class="grid grid-cols-2 gap-4 border border-transparent rounded-[24px] bg-[#1C2333]">
+                    <img class="service-icon" src="assets/img/desarrollador.png" alt="publicando">
+                    <div class="grid gap-1 text-center mt-10 ">
+                        <h3 class="font-bold text-xl">Publicación</h3>
                         <p>Planea, revisa y publica cada versión con controles de calidad automáticos.</p>
                     </div>
                 </li>
-                <li class="service-item">
-                    <img class="service-icon" src="assets/icons/analytics.svg" alt="">
-                    <div>
-                        <h3>Analítica</h3>
+                <li class="grid grid-cols-2 gap-4 border border-transparent rounded-[24px] bg-[#1C2333]">
+                    <img class="service-icon" src="assets/img/analizando.png" alt="publicando">
+                    <div class="grid gap-1 text-center mt-10 ">
+                        <h3 class="font-bold text-xl">Analítica</h3>
                         <p>Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.</p>
                     </div>
                 </li>
-                <li class="service-item">
-                    <img class="service-icon" src="assets/icons/support.svg" alt="">
-                    <div>
-                        <h3>Acompañamiento</h3>
+                <li class="grid grid-cols-2 gap-4 border border-transparent rounded-[24px] bg-[#1C2333]">
+                    <img class="service-icon" src="assets/img/auditoria.png" alt="publicando">
+                    <div class="grid gap-1 text-center mt-10 ">
+                        <h3 class="font-bold text-xl">Acompañamiento</h3>
                         <p>Un auditor asignado resuelve tus dudas y revisa contigo cada hallazgo.</p>
                     </div>
                 </li>
@@ -105,35 +105,42 @@
         </section>
 
         
-        <section id="faq" class="faq">
-            <div class="faq-questions">
-                <h2>Preguntas frecuentes</h2>
-
-                <details class="faq-item">
-                    <summary>¿Cómo me registro en el servicio?</summary>
-                    <p>Déjanos tu correo y un asesor te contactará en menos de 24 horas.</p>
-                </details>
-                <details class="faq-item">
-                    <summary>¿Qué debo preparar antes de empezar?</summary>
-                    <p>Acceso de lectura a tu repositorio y una breve descripción de tu producto.</p>
-                </details>
-                <details class="faq-item">
-                    <summary>¿Mi empresa necesita un equipo técnico propio?</summary>
-                    <p>No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades.</p>
-                </details>
+        <section id="faq" class="grid grid-cols-1 lg:grid-cols-2 gap-10 mx-10">
+            <h2 class="font-bold text-4xl">Preguntas frecuentes</h2>
+            <div class="grid grid-cols-1 gap-4 border rounded-[24px] bg-[#1C2333] p-4">
+                    <details class="faq-item">
+                        <summary>¿Cómo me registro en el servicio?</summary>
+                        <p>Déjanos tu correo y un asesor te contactará en menos de 24 horas.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>¿Qué debo preparar antes de empezar?</summary>
+                        <p>Acceso de lectura a tu repositorio y una breve descripción de tu producto.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>¿Mi empresa necesita un equipo técnico propio?</summary>
+                        <p>No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades.</p>
+                    </details>
             </div>
-
-            <div class="newsletter">
-                <h2>¿Cómo podemos ayudarte?</h2>
+        </section>
+        <section class ="grid grid-cols-1 gap-10 bg-[#1C2333] my-10 p-10">
+            <div class="grid gap-10 text-center">
+                <h2 class="font-bold text-4xl">¿Cómo podemos ayudarte?</h2>
                 <p>Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.</p>
-
-                <form class="subscribe-form" action="#faq">
-                    <label for="newsletter-email" class="sr-only">Correo electrónico</label>
-                    <input type="email" id="newsletter-email" name="email"
-                           placeholder="correo@ejemplo.com" autocomplete="email" required>
-                    <button type="submit">Suscribirme</button>
-                </form>
             </div>
+
+                <form class="formulario w-fit text-center mx-auto mt-2" action="#hero">
+                    <div>
+                        <label for="hero-email" class="sr-only">Correo electrónico</label>
+                    </div>
+                    <div>
+                        <input class="rellenar" type="email" id="hero-email" name="email"
+                        placeholder="correo@ejemplo.com" autocomplete="email" required>
+                    </div>
+                    <div >
+                        <button  class="boton text-[#0D121C]" type="submit">Suscribirme</button>
+                    </div>
+                </form>
+            
         </section>
 
 
