@@ -36,9 +36,4 @@ Diseño adaptable
 
 La distribución se ajusta a móvil, tableta y escritorio con los puntos de quiebre md y lg de Tailwind.
 
-Pendientes
-Conectar los formularios a un servicio que guarde los correos.
-Compilar Tailwind para producción, ya que el script para navegador está pensado para desarrollo.
-Autor
-
 Alejandro
