@@ -144,29 +144,33 @@
         </section>
 
 
-        <section id="testimonials" class="testimonials">
-            <span class="section-tag">Testimonios</span>
-            <h2>Lo que dicen nuestros clientes</h2>
+        
 
-            <div class="testimonials-list" tabindex="0" role="region"
-                 aria-label="Testimonios de clientes">
-                <article id="testimonial-1" class="testimonial-card">
-                    <header class="testimonial-author">
-                        <img class="testimonial-avatar" src="assets/img/amelia.jpg" alt="" loading="lazy">
-                        <div>
-                            <h3>Amelia Ortiz</h3>
-                            <p>Gerente general</p>
+<section class="w-full overflow-hidden py-8 bg-slate-900">
+  
+  <!-- Pista animada (pausa al pasar el mouse con hover:[animation-play-state:paused]) -->
+  <div class="flex w-max animate-[deslizar_15s_linear_infinite]">
+    
+    <!-- Grupo 1 de tarjetas -->
+    <div class="flex gap-6 pr-6">
+      <div class="w-64 p-6 bg-[#1C2333] text-white rounded-[24px] shrink-0">
+                <article class="grid gap-4">
+                    <header>
+                        <div class="grid gap-1">
+                            <h3>Mariana Quintero</h3>
+                            <p>Líder de producto</p>
                         </div>
                     </header>
                     <blockquote>
-                        <p>Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo.</p>
+                        <p>Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde el día uno.</p>
                     </blockquote>
                 </article>
-
-                <article id="testimonial-2" class="testimonial-card">
-                    <header class="testimonial-author">
-                        <img class="testimonial-avatar" src="assets/img/jacobo.jpg" alt="" loading="lazy">
-                        <div>
+            </div>
+      <div class="flex gap-6 pr-6">
+      <div class="w-64 p-6 bg-[#1C2333] text-white rounded-[24px] shrink-0">
+                <article class="grid gap-4">
+                    <header>
+                        <div class="grid gap-1">
                             <h3>Jacobo Restrepo</h3>
                             <p>CTO</p>
                         </div>
@@ -175,11 +179,58 @@
                         <p>Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora auditamos cada trimestre.</p>
                     </blockquote>
                 </article>
+            </div>
+      <div class="flex gap-6 pr-6">
+      <div class="w-64 p-6 bg-[#1C2333] text-white rounded-[24px] shrink-0">
+                <article class="grid gap-4">
+                    <header>
+                        <div class="grid gap-1">
+                            <h3>Mariana Quintero</h3>
+                            <p>Líder de producto</p>
+                        </div>
+                    </header>
+                    <blockquote>
+                        <p>Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde el día uno.</p>
+                    </blockquote>
+                </article>
+            </div>
+      
+    </div>
 
-                <article id="testimonial-3" class="testimonial-card">
-                    <header class="testimonial-author">
-                        <img class="testimonial-avatar" src="assets/img/mariana.jpg" alt="" loading="lazy">
-                        <div>
+    <!-- Grupo 2 (Copia exacta del Grupo 1 para el bucle infinito) -->
+    <div class="flex gap-6 pr-6">
+      <div class="w-64 p-6 bg-[#1C2333] text-white rounded-[24px] shrink-0">
+                <article class="grid gap-4">
+                    <header>
+                        <div class="grid gap-1">
+                            <h3>Mariana Quintero</h3>
+                            <p>Líder de producto</p>
+                        </div>
+                    </header>
+                    <blockquote>
+                        <p>Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde el día uno.</p>
+                    </blockquote>
+                </article>
+            </div>
+      <div class="flex gap-6 pr-6">
+      <div class="w-64 p-6 bg-[#1C2333] text-white rounded-[24px] shrink-0">
+                <article class="grid gap-4">
+                    <header>
+                        <div class="grid gap-1">
+                            <h3>Jacobo Restrepo</h3>
+                            <p>CTO</p>
+                        </div>
+                    </header>
+                    <blockquote>
+                        <p>Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora auditamos cada trimestre.</p>
+                    </blockquote>
+                </article>
+            </div>
+      <div class="flex gap-6 pr-6">
+      <div class="w-64 p-6 bg-[#1C2333] text-white rounded-[24px] shrink-0">
+                <article class="grid gap-4">
+                    <header>
+                        <div class="grid gap-1">
                             <h3>Mariana Quintero</h3>
                             <p>Líder de producto</p>
                         </div>
@@ -190,20 +241,16 @@
                 </article>
             </div>
 
-            <nav class="carousel-controls" aria-label="Elegir testimonio">
-                <a href="#testimonial-1" aria-label="Testimonio de Amelia Ortiz">1</a>
-                <a href="#testimonial-2" aria-label="Testimonio de Jacobo Restrepo">2</a>
-                <a href="#testimonial-3" aria-label="Testimonio de Mariana Quintero">3</a>
-            </nav>
-        </section>
+  </div>
+</section>
 
     </main>
 
    
-    <footer class="footer">
+    <footer class="bg-[#0D121C] grid grid-cols-2 gap-4 p-4 text-center">
         <p>© 2026 Valhalla. Todos los derechos reservados.</p>
-        <nav aria-label="Navegación del pie de página">
-            <ul class="footer-links">
+        <nav class="flex justify-center">
+            <ul class="grid grid-cols-1 lg:flex gap-4">
                 <li><a href="#about">Nosotros</a></li>
                 <li><a href="#services">Servicios</a></li>
                 <li><a href="#testimonials">Testimonios</a></li>
